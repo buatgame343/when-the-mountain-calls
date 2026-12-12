@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>When the Mountain Calls</title><link rel="stylesheet" href="style.css"></head><body>
+<header><div><h1>&#9968; WHEN THE MOUNTAIN CALLS</h1><div class="sub">An original ASCII roguelike &middot; nine seeded regions &middot; one true quest &middot; death ends the run<br>Credits: original ASCII art and code by Arsip Langit Studio; no external art pack or library.</div></div>
+<div class="row"><input id="seed" size="12" aria-label="Seed"><button id="newRun">New run</button></div></header>
+<main>
+<section class="panel"><div id="game" aria-label="Game map"></div>
+<div class="row small"><span><kbd>WASD</kbd>/<kbd>Arrows</kbd> move &amp; bump</span><span><kbd>Space</kbd> wait</span><span><kbd>Q</kbd> potion</span><span><kbd>E</kbd> read</span><span><kbd>R</kbd> restart</span></div></section>
+<aside>
+<section class="panel" id="encounter"><h2>ENCOUNTER</h2><div id="encText"></div><div class="row">
+<button data-act="attack">1 Attack</button><button data-act="feint">2 Feint</button><button data-act="guard">3 Guard</button><button data-act="flee">4 Flee</button></div>
+<div class="small">Attack: reliable. Feint: risky big damage + dodge. Guard: halve next hit and counter. Flee: escape, foe may strike.</div></section>
+<section class="panel"><h2>ADVENTURER @</h2><div id="stats"></div></section>
+<section class="panel"><h2>QUEST &amp; TRUE CLUES</h2><div id="quest" class="small"></div></section>
+<section class="panel"><h2>NINE REGIONS</h2><div id="regions" class="small"></div></section>
+<section class="panel"><h2>CHRONICLE</h2><div id="log"></div></section>
+</aside></main>
+<footer class="small" style="padding:0 14px 12px">Credits: original ASCII art and code by Arsip Langit Studio; no external art pack, library, or network asset is used.</footer>
+<script src="game.js"></script></body></html>
