@@ -1,3 +1,4 @@
+// When the Mountain Calls — version 2, revised entry build.
 "use strict";
 /*
  * When the Mountain Calls — an original ASCII roguelike.
@@ -819,3 +820,5 @@ stageScene(params.get("scene") || "cover");
 
 // A tiny handle for automated checks; the game itself needs no console.
 window.__mountainCalls = { state, newRun, tryMove, encounterChoice };
+
+// End of When the Mountain Calls — may the summit answer kindly.
